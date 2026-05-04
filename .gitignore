@@ -1,0 +1,58 @@
+# Node modules (both frontend & backend)
+
+node_modules/
+**/node_modules/
+
+# Logs
+
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+
+.env
+.env.*
+!.env.example
+
+# Build folders
+
+dist/
+build/
+.next/
+out/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# IDE files
+
+.vscode/
+.idea/
+
+# Coverage
+
+coverage/
+
+# Temporary files
+
+tmp/
+temp/
+
+# Cache
+
+.cache/
+
+# MongoDB dump (optional ignore if needed)
+
+*.json
+
+# Lock files (optional, keep if needed)
+
+# package-lock.json
+
+# yarn.lock
